@@ -1,0 +1,10 @@
+# Only the plugin and its documentation are published
+/*
+!/.gitignore
+!/plugin/
+!/README.md
+!/LICENSE
+!/crear_zip.py
+!/mobileread_post.txt
+__pycache__/
+*.pyc

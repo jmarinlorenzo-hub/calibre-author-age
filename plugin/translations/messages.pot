@@ -1,0 +1,516 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: action.py:27 action.py:54 config.py:213 config.py:216 config.py:207 dialogs.py:66 jobs.py:20
+msgid "Author Age"
+msgstr ""
+
+#: action.py:27
+msgid "Year of first publication and author's birth year\nfor the selected books"
+msgstr ""
+
+#: action.py:38
+msgid "Process the selected books"
+msgstr ""
+
+#: action.py:40
+msgid "Process the selected books, overwriting existing values"
+msgstr ""
+
+#: action.py:42
+msgid "Process the whole library"
+msgstr ""
+
+#: action.py:45
+msgid "Customize plugin…"
+msgstr ""
+
+#: action.py:56
+msgid "An Author Age job is already running. Wait until it finishes (see Jobs, bottom right)."
+msgstr ""
+
+#: action.py:62
+msgid "Choose or create the columns in «Customize plugin…» (menu of the Author Age button)."
+msgstr ""
+
+#: action.py:73
+msgid "No books are selected."
+msgstr ""
+
+#: action.py:95
+msgid "Author Age: processing {0} books in the background"
+msgstr ""
+
+#: action.py:113
+msgid "Author Age: the job failed"
+msgstr ""
+
+#: action.py:144
+msgid ", overwriting existing values"
+msgstr ""
+
+#: action.py:145
+msgid ", existing values left untouched"
+msgstr ""
+
+#: action.py:86
+msgid "All {0} books already have both columns filled in."
+msgstr ""
+
+#: action.py:93
+msgid "Author Age: {0} books"
+msgstr ""
+
+#: action.py:140
+msgid "Skipped because both columns were already filled in: {0}"
+msgstr ""
+
+#: action.py:141
+msgid "Written: {0} first publication years and {1} birth years ({2} of them from DOUBTFUL books with a reliable author)"
+msgstr ""
+
+#: action.py:66
+msgid "Process all {0} books in the library?\n\nWith an empty cache it can take hours; books already looked up are fast. You can keep using calibre in the meantime."
+msgstr ""
+
+#: action.py:75
+msgid "The values already in the columns {0} and {1} of the {2} selected books will be overwritten. Continue?"
+msgstr ""
+
+#: action.py:137
+msgid "OK: {0} · DOUBTFUL: {1} · IGNORED: {2}"
+msgstr ""
+
+#: action.py:147
+msgid "{0} books had network errors: process them again later (books already looked up are fast)."
+msgstr ""
+
+#: config.py:29
+msgid "First published"
+msgstr ""
+
+#: config.py:30
+msgid "Author born"
+msgstr ""
+
+#: config.py:31
+msgid "Author age"
+msgstr ""
+
+#: config.py:85 config.py:176
+msgid "Both columns are the same."
+msgstr ""
+
+#: config.py:112
+msgid "Create columns"
+msgstr ""
+
+#: config.py:113
+msgid "Creates «First published» (#first_published) and «Author born» (#author_born), integer columns, and «Author age» (#author_age), a column built from the other two. Columns that already exist are not touched."
+msgstr ""
+
+#: config.py:128
+msgid "e-mail or URL (optional)"
+msgstr ""
+
+#: config.py:129
+msgid "Contact:"
+msgstr ""
+
+#: config.py:130
+msgid "Sent to Wikidata and Open Library with every query, as their policies recommend. If empty, only the plugin's name and web page are sent."
+msgstr ""
+
+#: config.py:140
+msgid "Open ignorar.txt"
+msgstr ""
+
+#: config.py:142
+msgid "Open folder"
+msgstr ""
+
+#: config.py:103
+msgid "First publication year:"
+msgstr ""
+
+#: config.py:104
+msgid "Author's birth year:"
+msgstr ""
+
+#: config.py:160
+msgid "{0} (created: restart calibre)"
+msgstr ""
+
+#: config.py:160
+msgid "{0} (does not exist)"
+msgstr ""
+
+#: config.py:169
+msgid "There are no integer custom columns. Click «Create columns»."
+msgstr ""
+
+#: config.py:178
+msgid "Restart calibre to use the new columns."
+msgstr ""
+
+#: config.py:216
+msgid "The columns already exist; nothing has been created."
+msgstr ""
+
+#: config.py:79
+msgid "No column has been chosen for the first publication year."
+msgstr ""
+
+#: config.py:80
+msgid "No column has been chosen for the author's birth year."
+msgstr ""
+
+#: config.py:136
+msgid "Cache and ignorar.txt are in:\n{0}"
+msgstr ""
+
+#: config.py:213
+msgid "Created columns: {0}.\n\nRestart calibre before using them."
+msgstr ""
+
+#: config.py:82
+msgid "The column {0} does not exist in this library or is not an integer column. If you have just created it, restart calibre."
+msgstr ""
+
+#: config.py:173
+msgid "The column {0} does not exist in this library."
+msgstr ""
+
+#: config.py:207
+msgid "Could not create the columns: {0}"
+msgstr ""
+
+#: core.py:119
+msgid "id"
+msgstr ""
+
+#: core.py:119
+msgid "title"
+msgstr ""
+
+#: core.py:119
+msgid "original_title"
+msgstr ""
+
+#: core.py:119
+msgid "author"
+msgstr ""
+
+#: core.py:120
+msgid "birth_year"
+msgstr ""
+
+#: core.py:120
+msgid "first_pub_year"
+msgstr ""
+
+#: core.py:120
+msgid "age"
+msgstr ""
+
+#: core.py:120
+msgid "source"
+msgstr ""
+
+#: core.py:121
+msgid "confidence"
+msgstr ""
+
+#: core.py:121
+msgid "status"
+msgstr ""
+
+#: core.py:121
+msgid "reason"
+msgstr ""
+
+#: core.py:121
+msgid "reliable_author"
+msgstr ""
+
+#: core.py:122
+msgid "candidate"
+msgstr ""
+
+#: core.py:122
+msgid "wikidata_author"
+msgstr ""
+
+#: core.py:122
+msgid "work"
+msgstr ""
+
+#: core.py:123
+msgid "link_wikidata"
+msgstr ""
+
+#: core.py:123
+msgid "link_openlibrary"
+msgstr ""
+
+#: core.py:124
+msgid "link_google"
+msgstr ""
+
+#: core.py:136 core.py:1001
+msgid "yes"
+msgstr ""
+
+#: core.py:650 core.py:596
+msgid "author not found in Wikidata"
+msgstr ""
+
+#: core.py:799
+msgid "collective or anonymous author"
+msgstr ""
+
+#: core.py:801
+msgid "the author is an organisation"
+msgstr ""
+
+#: core.py:803
+msgid "the author is a user name"
+msgstr ""
+
+#: core.py:805
+msgid "not an authored book (file, manual or course)"
+msgstr ""
+
+#: core.py:136
+msgid "no"
+msgstr ""
+
+#: core.py:614
+msgid "work not found in Wikidata"
+msgstr ""
+
+#: core.py:619 core.py:647
+msgid "author without birth date in Wikidata"
+msgstr ""
+
+#: core.py:649
+msgid "nobody in Wikidata with that name was of publishing age that year"
+msgstr ""
+
+#: core.py:837
+msgid "title and author swapped in calibre?"
+msgstr ""
+
+#: core.py:839
+msgid "collection: the year may be that of the collection"
+msgstr ""
+
+#: core.py:128
+msgid "OK"
+msgstr ""
+
+#: core.py:128
+msgid "DOUBTFUL"
+msgstr ""
+
+#: core.py:128
+msgid "IGNORED"
+msgstr ""
+
+#: core.py:132
+msgid "high"
+msgstr ""
+
+#: core.py:132
+msgid "medium"
+msgstr ""
+
+#: core.py:132
+msgid "low"
+msgstr ""
+
+#: core.py:620
+msgid "ambiguous author in Wikidata ({0} people)"
+msgstr ""
+
+#: core.py:830
+msgid "author missing in calibre"
+msgstr ""
+
+#: core.py:937
+msgid "first publication missing"
+msgstr ""
+
+#: core.py:495
+msgid "only writer among {0} namesakes"
+msgstr ""
+
+#: core.py:616
+msgid "work not found in Wikidata; {0} people with that name, the writer is proposed"
+msgstr ""
+
+#: core.py:645
+msgid "ambiguous author in Wikidata ({0} possible people)"
+msgstr ""
+
+#: core.py:815
+msgid "first edition"
+msgstr ""
+
+#: core.py:924
+msgid "title only similar; see candidate"
+msgstr ""
+
+#: core.py:933
+msgid "no answer when searching {0}"
+msgstr ""
+
+#: core.py:938
+msgid "no data"
+msgstr ""
+
+#: core.py:940
+msgid "birth year missing"
+msgstr ""
+
+#: core.py:946
+msgid "unusual age ({0}), check"
+msgstr ""
+
+#: core.py:954
+msgid "no namesake in Wikidata fits"
+msgstr ""
+
+#: core.py:959
+msgid "posthumous publication (died in {0})"
+msgstr ""
+
+#: core.py:961
+msgid "first publication later than the calibre date ({0})"
+msgstr ""
+
+#: core.py:220
+msgid "Cache: discarded {0} error responses saved earlier; they will be queried again."
+msgstr ""
+
+#: core.py:501
+msgid "the best known of {0} writers with the same name ({1} vs {2} Wikipedia articles)"
+msgstr ""
+
+#: core.py:644
+msgid "author: {0}"
+msgstr ""
+
+#: core.py:834
+msgid "author from Antiquity (born {0} BC)"
+msgstr ""
+
+#: core.py:865
+msgid "the EPUB gives {0}, which is the author's birth year: not used"
+msgstr ""
+
+#: core.py:911
+msgid "OL author"
+msgstr ""
+
+#: core.py:912
+msgid "author only in Open Library"
+msgstr ""
+
+#: core.py:927
+msgid "work not found in Open Library"
+msgstr ""
+
+#: core.py:982
+msgid "IGNORED (not written to calibre)"
+msgstr ""
+
+#: core.py:1013 core.py:1019
+msgid "network error (retried on the next run)"
+msgstr ""
+
+#: core.py:1019
+msgid "program error"
+msgstr ""
+
+#: core.py:301
+msgid "{0} consecutive {1} responses from {2}: pausing {3} s..."
+msgstr ""
+
+#: core.py:956
+msgid "proposed author: {0} (b. {1})"
+msgstr ""
+
+#: core.py:787
+msgid "ignorar.txt, line {0} not recognised: {1}"
+msgstr ""
+
+#: dialogs.py:17
+msgid "Title"
+msgstr ""
+
+#: dialogs.py:17
+msgid "Author"
+msgstr ""
+
+#: dialogs.py:17
+msgid "Born"
+msgstr ""
+
+#: dialogs.py:18
+msgid "1st pub."
+msgstr ""
+
+#: dialogs.py:18
+msgid "Age"
+msgstr ""
+
+#: dialogs.py:18
+msgid "Reason"
+msgstr ""
+
+#: dialogs.py:19
+msgid "Candidate"
+msgstr ""
+
+#: dialogs.py:26
+msgid "Author Age: result"
+msgstr ""
+
+#: dialogs.py:71
+msgid "Save the DOUBTFUL books"
+msgstr ""
+
+#: dialogs.py:66
+msgid "Copied {0} books (tab-separated)."
+msgstr ""
+
+#: dialogs.py:72
+msgid "doubtful"
+msgstr ""
+
+#: dialogs.py:38
+msgid "DOUBTFUL ({0}):"
+msgstr ""
+
+#: dialogs.py:55
+msgid "Copy"
+msgstr ""
+
+#: dialogs.py:56
+msgid "Save CSV…"
+msgstr ""
+
+#: jobs.py:17
+msgid "Cache: {0} saved responses"
+msgstr ""
+
+#: jobs.py:28
+msgid "Finished in {0} s"
+msgstr ""
+
+#: jobs.py:25
+msgid "Author Age: {0} of {1}"
+msgstr ""
+

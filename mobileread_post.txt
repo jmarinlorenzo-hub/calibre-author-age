@@ -1,0 +1,84 @@
+[SIZE="4"][B]Author Age[/B][/SIZE]
+
+Reading a book at exactly the same age its author was when writing it creates a special connection: you share the same stage of life, the same concerns and the same view of the world from which the work was born. Author Age adds that age to your calibre library, so you can find the books written at your age.
+
+[B]What it does[/B]
+
+For each selected book, Author Age looks up:
+[LIST]
+[*]the [B]year of first publication[/B] of the work (not of your edition or translation), and
+[*]the [B]birth year of its first author[/B],
+[/LIST]
+and writes them into two integer custom columns. A third column, built from the other two, shows the author's age when the book was first published.
+
+The work runs as a background job, so calibre stays usable. At the end, a summary shows how many books were filled in and lists the doubtful ones, with the reason. You can copy that list or save it as CSV.
+
+Only reliable results are written:
+[LIST]
+[*][B]OK[/B]: both years found and consistent. Both columns are filled in.
+[*][B]DOUBTFUL[/B]: something is missing or suspicious (unusual age under 22 or over 85, posthumous publication, namesakes that do not fit, title only partly matching...). Only the birth year is written, and only when the author was identified without doubt.
+[*][B]IGNORED[/B]: collective or anonymous authors, organisations, user names, files that are not books, authors from Antiquity and your own rules in ignorar.txt.
+[/LIST]
+Existing values are never overwritten unless you choose "Process the selected books, overwriting existing values" (with confirmation).
+
+[B]Data sources[/B]
+[LIST=1]
+[*]The EPUB itself: the information page of many Spanish EPUBs (e.g. ePubLibre), with the original title and a line such as "Author Name, 1954" giving the year of first publication. Original-title lines in English, French, Italian, German and Catalan are also recognised.
+[*][URL="https://www.wikidata.org"]Wikidata[/URL]: authors (birth and death dates, occupation) and works (publication date). Namesakes are told apart by their works, occupation and age.
+[*][URL="https://openlibrary.org"]Open Library[/URL]: by ISBN, title and author, only when the EPUB and Wikidata give no reliable answer.
+[/LIST]
+Searches use the book's language, English and the language of calibre's interface. Responses are cached, so books already looked up are almost instant. Requests are polite:
+[LIST]
+[*]one request at a time per service, with a pause between requests (three books are processed at a time);
+[*]the plugin honours Retry-After and pauses for longer after repeated HTTP 429 answers;
+[*]the User-Agent identifies the plugin, and you can add your own contact address in the settings.
+[/LIST]
+
+[B]Columns[/B]
+
+In Customize plugin, choose two existing integer columns or click [B]Create columns[/B], which creates:
+[LIST]
+[*]First published (#first_published), integers
+[*]Author born (#author_born), integers
+[*]Author age (#author_age), a column built from the other two and sorted as a number:
+[CODE]program: if $#first_published && $#author_born then format_number(subtract($#first_published, $#author_born), '{0:.0f}') fi[/CODE]
+[/LIST]
+Restart calibre after creating the columns.
+
+[B]Settings and files[/B]
+[LIST]
+[*]Contact (optional): e-mail or URL added to the User-Agent.
+[*]ignorar.txt: your own rules, one per line: autor:Exact Name, id:123 or titulo:text in the title.
+[*]The cache and ignorar.txt are in calibre's configuration folder, under plugins/author_age/.
+[/LIST]
+
+[B]Installation[/B]
+
+Download the zip attached below. In calibre: Preferences → Plugins → Load plugin from file. Add the button to the main toolbar, restart calibre and open Customize plugin… to choose or create the columns.
+
+[B]Requirements:[/B] calibre 6.0 or later. Languages: English, Spanish (translations welcome: a messages.pot file is included in the source).
+
+[B]Limitations[/B]
+[LIST]
+[*]Years come from public databases and may be wrong or missing, especially for little-known books, translations and collections (for collections, the year may be that of the collection).
+[*]Only the first author is considered.
+[*]Authors not in Wikidata or Open Library cannot be identified (DOUBTFUL).
+[*]A large library with an empty cache takes time: a new author needs several requests.
+[/LIST]
+
+[B]Finding the books written at your age[/B]
+
+Search for [B]#author_age:=50[/B], or use a margin:
+[CODE]#author_age:>=48 and #author_age:<=52[/CODE]
+Save it as a saved search (the star next to the search box → Save current search), for example "Books of my age", and edit the numbers on your birthday.
+
+[B]Source code:[/B] [URL="https://github.com/jmarinlorenzo-hub/calibre-author-age"]https://github.com/jmarinlorenzo-hub/calibre-author-age[/URL]
+
+[B]License:[/B] GPL v3. The plugin structure follows the Count Pages plugin by Grant Drake (kiwidude), also GPL v3. Data from Wikidata (CC0) and Open Library.
+
+[B]Version history[/B]
+
+[B]1.0.0[/B] (December 2026)
+[LIST]
+[*]First public release.
+[/LIST]

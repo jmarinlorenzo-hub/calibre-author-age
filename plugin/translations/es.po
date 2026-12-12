@@ -1,0 +1,397 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Author Age 1.0.0\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# --- action.py
+msgid "Author Age"
+msgstr "Edad autor"
+
+msgid "Year of first publication and author's birth year\nfor the selected books"
+msgstr "Año de primera publicación y nacimiento del autor\nde los libros seleccionados"
+
+msgid "Process the selected books"
+msgstr "Procesar los libros seleccionados"
+
+msgid "Process the selected books, overwriting existing values"
+msgstr "Procesar los seleccionados sobrescribiendo lo ya relleno"
+
+msgid "Process the whole library"
+msgstr "Procesar toda la biblioteca"
+
+msgid "Customize plugin…"
+msgstr "Configurar…"
+
+msgid "An Author Age job is already running. Wait until it finishes (see Jobs, bottom right)."
+msgstr "Ya hay una tarea de Edad autor en marcha. Espera a que termine (ver Tareas, abajo a la derecha)."
+
+msgid "Choose or create the columns in «Customize plugin…» (menu of the Author Age button)."
+msgstr "Elige o crea las columnas en «Configurar…» (menú del botón Edad autor)."
+
+msgid "No books are selected."
+msgstr "No hay libros seleccionados."
+
+msgid "Author Age: processing {0} books in the background"
+msgstr "Edad autor: procesando {0} libros en segundo plano"
+
+msgid "Author Age: the job failed"
+msgstr "Edad autor: la tarea ha fallado"
+
+msgid ", overwriting existing values"
+msgstr ", sobrescribiendo lo que hubiera"
+
+msgid ", existing values left untouched"
+msgstr ", sin tocar lo ya relleno"
+
+msgid "All {0} books already have both columns filled in."
+msgstr "Los {0} libros ya tienen las dos columnas rellenas."
+
+msgid "Author Age: {0} books"
+msgstr "Edad autor: {0} libros"
+
+msgid "Skipped because both columns were already filled in: {0}"
+msgstr "Saltados porque ya tenían las dos columnas: {0}"
+
+msgid "Written: {0} first publication years and {1} birth years ({2} of them from DOUBTFUL books with a reliable author)"
+msgstr "Escrito: {0} años de primera publicación y {1} de nacimiento ({2} de DUDOSO con autor fiable)"
+
+msgid "Process all {0} books in the library?\n\nWith an empty cache it can take hours; books already looked up are fast. You can keep using calibre in the meantime."
+msgstr "¿Procesar los {0} libros de la biblioteca?\n\nCon la caché vacía puede tardar horas; lo ya consultado va rápido. Calibre se puede seguir usando mientras tanto."
+
+msgid "The values already in the columns {0} and {1} of the {2} selected books will be overwritten. Continue?"
+msgstr "Se sobrescribirán los valores que ya haya en las columnas {0} y {1} de los {2} libros seleccionados. ¿Continuar?"
+
+msgid "OK: {0} · DOUBTFUL: {1} · IGNORED: {2}"
+msgstr "OK: {0} · DUDOSO: {1} · IGNORAR: {2}"
+
+msgid "{0} books had network errors: process them again later (books already looked up are fast)."
+msgstr "{0} libros con error de red: vuelve a procesarlos más tarde (lo ya consultado va rápido)."
+
+# --- config.py
+msgid "First published"
+msgstr "Primera publicación"
+
+msgid "Author born"
+msgstr "Nacimiento autor"
+
+msgid "Author age"
+msgstr "Edad autor"
+
+msgid "Both columns are the same."
+msgstr "Las dos columnas son la misma."
+
+msgid "Create columns"
+msgstr "Crear columnas"
+
+msgid "Creates «First published» (#first_published) and «Author born» (#author_born), integer columns, and «Author age» (#author_age), a column built from the other two. Columns that already exist are not touched."
+msgstr "Crea «Primera publicación» (#first_published) y «Nacimiento autor» (#author_born), de números enteros, y «Edad autor» (#author_age), calculada a partir de las otras dos. Las columnas que ya existen no se tocan."
+
+msgid "e-mail or URL (optional)"
+msgstr "correo o URL (opcional)"
+
+msgid "Contact:"
+msgstr "Contacto:"
+
+msgid "Sent to Wikidata and Open Library with every query, as their policies recommend. If empty, only the plugin's name and web page are sent."
+msgstr "Se envía a Wikidata y Open Library en cada consulta, como recomiendan sus normas. Si está vacío, solo se envían el nombre y la página web del plugin."
+
+msgid "Open ignorar.txt"
+msgstr "Abrir ignorar.txt"
+
+msgid "Open folder"
+msgstr "Abrir carpeta"
+
+msgid "First publication year:"
+msgstr "Año de primera publicación:"
+
+msgid "Author's birth year:"
+msgstr "Año de nacimiento del autor:"
+
+msgid "{0} (created: restart calibre)"
+msgstr "{0} (creada: reinicia Calibre)"
+
+msgid "{0} (does not exist)"
+msgstr "{0} (no existe)"
+
+msgid "There are no integer custom columns. Click «Create columns»."
+msgstr "No hay columnas personalizadas de números enteros. Pulsa «Crear columnas»."
+
+msgid "Restart calibre to use the new columns."
+msgstr "Reinicia Calibre para usar las columnas nuevas."
+
+msgid "The columns already exist; nothing has been created."
+msgstr "Las columnas ya existen; no se ha creado nada."
+
+msgid "No column has been chosen for the first publication year."
+msgstr "No hay columna elegida para el año de primera publicación."
+
+msgid "No column has been chosen for the author's birth year."
+msgstr "No hay columna elegida para el año de nacimiento del autor."
+
+msgid "Cache and ignorar.txt are in:\n{0}"
+msgstr "Caché e ignorar.txt en:\n{0}"
+
+msgid "Created columns: {0}.\n\nRestart calibre before using them."
+msgstr "Columnas creadas: {0}.\n\nReinicia Calibre antes de usarlas."
+
+msgid "The column {0} does not exist in this library or is not an integer column. If you have just created it, restart calibre."
+msgstr "La columna {0} no existe en esta biblioteca o no es de números enteros. Si acabas de crearla, reinicia Calibre."
+
+msgid "The column {0} does not exist in this library."
+msgstr "La columna {0} no existe en esta biblioteca."
+
+msgid "Could not create the columns: {0}"
+msgstr "No se han podido crear las columnas: {0}"
+
+# --- dialogs.py
+msgid "Title"
+msgstr "Título"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Born"
+msgstr "Nac."
+
+msgid "1st pub."
+msgstr "1.ª pub."
+
+msgid "Age"
+msgstr "Edad"
+
+msgid "Reason"
+msgstr "Motivo"
+
+msgid "Candidate"
+msgstr "Candidato"
+
+msgid "Author Age: result"
+msgstr "Edad autor: resultado"
+
+msgid "Save the DOUBTFUL books"
+msgstr "Guardar los DUDOSO"
+
+msgid "Copied {0} books (tab-separated)."
+msgstr "Copiados {0} libros (separados por tabuladores)."
+
+msgid "doubtful"
+msgstr "dudosos"
+
+msgid "DOUBTFUL ({0}):"
+msgstr "DUDOSO ({0}):"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Save CSV…"
+msgstr "Guardar CSV…"
+
+# --- jobs.py
+msgid "Cache: {0} saved responses"
+msgstr "Caché: {0} respuestas guardadas"
+
+msgid "Finished in {0} s"
+msgstr "Terminado en {0} s"
+
+msgid "Author Age: {0} of {1}"
+msgstr "Edad autor: {0} de {1}"
+
+# --- core.py: estados, valores y cabeceras del CSV
+msgid "OK"
+msgstr "OK"
+
+msgid "DOUBTFUL"
+msgstr "DUDOSO"
+
+msgid "IGNORED"
+msgstr "IGNORAR"
+
+msgid "high"
+msgstr "alta"
+
+msgid "medium"
+msgstr "media"
+
+msgid "low"
+msgstr "baja"
+
+msgid "yes"
+msgstr "sí"
+
+msgid "no"
+msgstr "no"
+
+msgid "id"
+msgstr "id"
+
+msgid "title"
+msgstr "titulo"
+
+msgid "original_title"
+msgstr "titulo_original"
+
+msgid "author"
+msgstr "autor"
+
+msgid "birth_year"
+msgstr "anio_nac"
+
+msgid "first_pub_year"
+msgstr "anio_1a_pub"
+
+msgid "age"
+msgstr "edad"
+
+msgid "source"
+msgstr "fuente"
+
+msgid "confidence"
+msgstr "confianza"
+
+msgid "status"
+msgstr "estado"
+
+msgid "reason"
+msgstr "motivo"
+
+msgid "reliable_author"
+msgstr "autor_fiable"
+
+msgid "candidate"
+msgstr "candidato"
+
+msgid "wikidata_author"
+msgstr "wikidata_autor"
+
+msgid "work"
+msgstr "obra"
+
+msgid "link_wikidata"
+msgstr "enlace_wikidata"
+
+msgid "link_openlibrary"
+msgstr "enlace_openlibrary"
+
+msgid "link_google"
+msgstr "enlace_google"
+
+msgid "IGNORED (not written to calibre)"
+msgstr "IGNORAR (no se escriben en Calibre)"
+
+# --- core.py: motivos
+msgid "author not found in Wikidata"
+msgstr "autor no encontrado en Wikidata"
+
+msgid "collective or anonymous author"
+msgstr "autor colectivo o desconocido"
+
+msgid "the author is an organisation"
+msgstr "el autor es una organización"
+
+msgid "the author is a user name"
+msgstr "el autor es un nombre de usuario"
+
+msgid "not an authored book (file, manual or course)"
+msgstr "no es un libro de autor (archivo, manual o curso)"
+
+msgid "work not found in Wikidata"
+msgstr "obra no encontrada en Wikidata"
+
+msgid "author without birth date in Wikidata"
+msgstr "autor sin fecha de nacimiento en Wikidata"
+
+msgid "nobody in Wikidata with that name was of publishing age that year"
+msgstr "ninguna persona de Wikidata con ese nombre tenía edad de publicar ese año"
+
+msgid "title and author swapped in calibre?"
+msgstr "¿título y autor intercambiados en Calibre?"
+
+msgid "collection: the year may be that of the collection"
+msgstr "recopilación: el año puede ser el de la recopilación"
+
+msgid "ambiguous author in Wikidata ({0} people)"
+msgstr "autor ambiguo en Wikidata ({0} personas)"
+
+msgid "author missing in calibre"
+msgstr "falta el autor en Calibre"
+
+msgid "first publication missing"
+msgstr "falta 1.ª pub."
+
+msgid "only writer among {0} namesakes"
+msgstr "único escritor entre {0} homónimos"
+
+msgid "work not found in Wikidata; {0} people with that name, the writer is proposed"
+msgstr "obra no encontrada en Wikidata; {0} personas con ese nombre, se propone la que escribe"
+
+msgid "ambiguous author in Wikidata ({0} possible people)"
+msgstr "autor ambiguo en Wikidata ({0} personas posibles)"
+
+msgid "first edition"
+msgstr "primera edición"
+
+msgid "title only similar; see candidate"
+msgstr "título solo parecido; ver candidato"
+
+msgid "no answer when searching {0}"
+msgstr "sin respuesta al buscar {0}"
+
+msgid "no data"
+msgstr "sin datos"
+
+msgid "birth year missing"
+msgstr "falta año de nacimiento"
+
+msgid "unusual age ({0}), check"
+msgstr "edad poco habitual ({0}), revisar"
+
+msgid "no namesake in Wikidata fits"
+msgstr "ningún homónimo de Wikidata encaja"
+
+msgid "posthumous publication (died in {0})"
+msgstr "publicación póstuma (murió en {0})"
+
+msgid "first publication later than the calibre date ({0})"
+msgstr "1.ª pub. posterior a la fecha de Calibre ({0})"
+
+msgid "Cache: discarded {0} error responses saved earlier; they will be queried again."
+msgstr "Caché: descartadas {0} respuestas de error guardadas antes; se volverán a consultar."
+
+msgid "the best known of {0} writers with the same name ({1} vs {2} Wikipedia articles)"
+msgstr "el más conocido de {0} escritores homónimos ({1} frente a {2} artículos en Wikipedia)"
+
+msgid "author: {0}"
+msgstr "autor: {0}"
+
+msgid "author from Antiquity (born {0} BC)"
+msgstr "autor de la Antigüedad (nacido en {0} a. C.)"
+
+msgid "the EPUB gives {0}, which is the author's birth year: not used"
+msgstr "el EPUB da {0}, que es el nacimiento del autor: no se usa"
+
+msgid "OL author"
+msgstr "OL autor"
+
+msgid "author only in Open Library"
+msgstr "autor solo en Open Library"
+
+msgid "work not found in Open Library"
+msgstr "obra no encontrada en Open Library"
+
+msgid "network error (retried on the next run)"
+msgstr "error de red (se reintenta al relanzar)"
+
+msgid "program error"
+msgstr "error del programa"
+
+msgid "{0} consecutive {1} responses from {2}: pausing {3} s..."
+msgstr "{0} respuestas {1} seguidas de {2}: pausa de {3} s..."
+
+msgid "proposed author: {0} (b. {1})"
+msgstr "autor propuesto: {0} (n. {1})"
+
+msgid "ignorar.txt, line {0} not recognised: {1}"
+msgstr "ignorar.txt, línea {0} no reconocida: {1}"
